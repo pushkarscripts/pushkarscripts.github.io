@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pushkar Singh | Portfolio</title>
+    <meta name="description" content="Welcome to my portfolio website showcasing my projects and skills.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+    <link rel="alternate" type="application/rss+xml" title="PushkarScripts | Updates" href="rss.xml" />
+</head>
+<body>
+    <div id="background-layer"></div>
+    
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="bracket">&lt;</span>pushkarscripts<span class="bracket">/&gt;</span>
+            </a>
+            
+            <div class="nav-links desktop">
+                <a href="#" class="nav-link" data-section="home">home</a>
+                <a href="#tech-stack" class="nav-link" data-section="tech-stack">stack</a>
+                <!-- <a href="#experience" class="nav-link" data-section="experience">experience</a> -->
+                <a href="#projects" class="nav-link" data-section="projects">projects</a>
+            </div>
+
+            <button class="mobile-menu-btn" aria-label="Toggle Menu">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+            </button>
+        </div>
+        
+        <div class="mobile-menu">
+            <a href="#" class="mobile-link" onclick="closeMenu()">home</a>
+            <a href="#tech-stack" class="mobile-link" onclick="closeMenu()">stack</a>
+            <!-- <a href="#experience" class="mobile-link" onclick="closeMenu()">experience</a> -->
+            <a href="#projects" class="mobile-link" onclick="closeMenu()">projects</a>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="hero-content">
+                <div class="hero-image-wrapper">
+                    <div class="hero-glow"></div>
+                    <img src="public/ProfilePic.png" alt="Pushkar Singh" class="hero-img">
+                </div>
+                
+                <div class="hero-text">
+                    <h1>hi, i'm <span class="highlight">pushkar</span></h1>
+                    <div class="typewriter-container">
+                        <span id="typewriter-text"></span><span class="cursor">|</span>
+                    </div>
+                    
+                    <div class="social-icons">
+                        <a href="https://github.com/pushkarscripts" target="_blank" aria-label="GitHub" class="icon-link">
+                            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                        </a>
+                        <a href="https://linkedin.com/in/pushkarscripts" target="_blank" aria-label="LinkedIn" class="icon-link">
+                            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                        </a>
+                        <a href="mailto:pushkarsinghh246@gmail.com" aria-label="Email" class="icon-link">
+                            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                        </a>
+                    </div>
+
+                    <div class="hero-cta">
+                        <a href="https://drive.google.com/" target="_blank" rel="noopener noreferrer" class="btn primary">
+                            <span>resume</span>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+                        </a>
+                        <a href="mailto:pushkarsinghh246@gmail.com" class="btn cyan">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line><path d="M8 14h.01"></path><path d="M12 14h.01"></path><path d="M16 14h.01"></path><path d="M8 18h.01"></path><path d="M12 18h.01"></path><path d="M16 18h.01"></path></svg>
+                            <span>schedule a call</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="wavy-hr"><img src="public/wavy-hr.png" alt="divider"></div>
+
+        <!-- Tech Stack Section -->
+        <section id="tech-stack" class="reveal">
+            <h2 class="section-title">my <span class="highlight">tech stack</span></h2>
+            
+            <div class="tech-tabs">
+                <button class="tech-tab active" data-category="all">All</button>
+                <button class="tech-tab" data-category="frontend">Frontend</button>
+                <button class="tech-tab" data-category="backend">Backend</button>
+                <button class="tech-tab" data-category="devops">DevOps</button>
+                <button class="tech-tab" data-category="aiml">AI/ML</button>
+                <button class="tech-tab" data-category="databases">Databases</button>
+                <button class="tech-tab" data-category="tools">Tools</button>
+            </div>
+
+            <div class="tech-grid" id="tech-grid">
+                <!-- Populated by JS -->
+            </div>
+        </section>
+
+        <!-- 
+        <div class="wavy-hr"><img src="public/wavy-hr.png" alt="divider"></div>
+
+        <section id="experience" class="reveal">
+            <h2 class="section-title">my <span class="highlight">experience</span></h2>
+            
+            <div class="timeline-container">
+                <div class="timeline-line"></div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-marker">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path></svg>
+                    </div>
+                    <article class="timeline-card">
+                        <div class="timeline-header">
+                            <div>
+                                <h3>Full Stack Intern — Impact Analysis Tool</h3>
+                                <div class="timeline-meta">
+                                    <span class="company">Amazon Development Centre</span>
+                                    <span class="dot">•</span>
+                                    <span class="location">Bengaluru, India (Remote)</span>
+                                    <span class="dot">•</span>
+                                    <span class="date">Jan 2024 — Apr 2024</span>
+                                </div>
+                            </div>
+                        </div>
+                        <ul class="timeline-bullets">
+                            <li>Built a real-time transaction analysis tool used by 20+ teams.</li>
+                            <li>Implemented backend services in Java and front-end in React + TypeScript.</li>
+                            <li>Optimized queries and reduced latency for heavy dashboard views.</li>
+                        </ul>
+                        <div class="timeline-tech">
+                            <span>Java</span><span>React</span><span>TypeScript</span>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path></svg>
+                    </div>
+                    <article class="timeline-card">
+                        <div class="timeline-header">
+                            <div>
+                                <h3>Software Development Intern</h3>
+                                <div class="timeline-meta">
+                                    <span class="company">SNS Technosys</span>
+                                    <span class="dot">•</span>
+                                    <span class="location">Pune, India (Remote)</span>
+                                    <span class="dot">•</span>
+                                    <span class="date">Jun 2024 — Aug 2024</span>
+                                </div>
+                            </div>
+                        </div>
+                        <ul class="timeline-bullets">
+                            <li>Built MQTT pipeline to transfer device telemetry to an AWS backend.</li>
+                            <li>Wrote MySQL update routines and a dashboard to visualize live device data.</li>
+                            <li>Improved data ingestion throughput and monitoring.</li>
+                        </ul>
+                        <div class="timeline-tech">
+                            <span>Node.js</span><span>MySQL</span><span>AWS</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+        -->
+
+        <div class="wavy-hr"><img src="public/wavy-hr.png" alt="divider"></div>
+
+        <!-- Projects Section -->
+        <section id="projects" class="reveal">
+            <h2 class="section-title">featured <span class="highlight">projects</span></h2>
+            
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <article class="project-card">
+                    <div class="project-img-container">
+                        <img src="public/Flossum_Thumbnail.png" alt="Flossum" class="project-img">
+                    </div>
+                    <div class="project-content">
+                        <h3>Flossum</h3>
+                        <p>A terminal animation library built with Node.js, bringing fun and style to your CLI apps.</p>
+                        <div class="project-tech">
+                            <span>Node.js</span><span>JavaScript</span><span>NPM</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/pushkarscripts/flossum" target="_blank">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                                Code
+                            </a>
+                            <a href="https://flossum.vercel.app/" target="_blank">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                                Demo
+                            </a>
+                            <a href="https://youtu.be/18lzkb331Gk?si=bGjVdTPh0Dh5qSjI" target="_blank">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="23 7 16 12 23 17 23 7"></polygon><rect x="1" y="5" width="15" height="14" rx="2" ry="2"></rect></svg>
+                                Video
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 2 -->
+                <article class="project-card">
+                    <div class="project-img-container">
+                        <img src="public/Otto_Thumbnail.png" alt="Otto" class="project-img">
+                    </div>
+                    <div class="project-content">
+                        <h3>Otto</h3>
+                        <p>AI-powered Terms & Conditions analyzer for your browser.</p>
+                        <div class="project-tech">
+                            <span>React</span><span>Manifest v3</span><span>TypeScript</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/pushkarscripts/otto" target="_blank">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                                Code
+                            </a>
+                            <a href="https://pushkarscripts.github.io/otto/" target="_blank">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                                Link
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 3 -->
+                <article class="project-card">
+                    <div class="project-img-container">
+                        <img src="public/snake8086_Thumbnail.png" alt="snake8086" class="project-img">
+                    </div>
+                    <div class="project-content">
+                        <h3>snake8086</h3>
+                        <p>A classic Snake game implemented in 8086 Assembly Language.</p>
+                        <div class="project-tech">
+                            <span>Assembly</span><span>emu8086</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/pushkarscripts/snake8086" target="_blank">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                                Code
+                            </a>
+                            <a href="https://youtu.be/5efkf2vrvq8" target="_blank">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="23 7 16 12 23 17 23 7"></polygon><rect x="1" y="5" width="15" height="14" rx="2" ry="2"></rect></svg>
+                                Video
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 4 -->
+                <article class="project-card">
+                    <div class="project-img-container">
+                        <img src="public/openCSE_Preview.png" alt="openCSE" class="project-img">
+                    </div>
+                    <div class="project-content">
+                        <h3>openCSE</h3>
+                        <p>Free, open, and beginner-friendly documentation for all CSE subjects.</p>
+                        <div class="project-tech">
+                            <span>Next.js</span><span>React</span><span>Markdown</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/pushkarscripts/openCSE" target="_blank">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                                Code
+                            </a>
+                            <a href="https://opencse.vercel.app/" target="_blank">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                                Link
+                            </a>
+                            <a href="https://youtu.be/fcFGhlodrUs?si=-ptudnnE68MAsRd5" target="_blank">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="23 7 16 12 23 17 23 7"></polygon><rect x="1" y="5" width="15" height="14" rx="2" ry="2"></rect></svg>
+                                Video
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 5 -->
+                <article class="project-card">
+                    <div class="project-img-container">
+                        <img src="public/Lupin_Portfolio_Thumbnail.png" alt="Lupin Portfolio" class="project-img">
+                    </div>
+                    <div class="project-content">
+                        <h3>Lupin Portfolio</h3>
+                        <p>A personal portfolio built with Next.js, TailwindCSS, and custom animations.</p>
+                        <div class="project-tech">
+                            <span>Next.js</span><span>React</span><span>TailwindCSS</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/pushkarscripts/lupin-portfolio" target="_blank">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                                Code
+                            </a>
+                            <a href="https://lupin-portfolio.vercel.app/" target="_blank">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                                Demo
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 6 -->
+                <article class="project-card">
+                    <div class="project-img-container">
+                        <img src="https://placehold.co/600x400/1a1a2e/ffffff?text=Digital+Lock+System" alt="Digital Lock System" class="project-img">
+                    </div>
+                    <div class="project-content">
+                        <h3>Digital Lock System</h3>
+                        <p>Arduino-based password lock system simulated in TinkerCAD.</p>
+                        <div class="project-tech">
+                            <span>Arduino</span><span>C++</span><span>IoT</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/pushkarscripts/digital-lock-system" target="_blank">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                                Code
+                            </a>
+                            <a href="https://www.tinkercad.com/things/gwrEJWqgVo8/editel?returnTo=%2Fdashboard%2Fdesigns%2Fcircuits&sharecode=n-xoasbSOLPOZeyzNY2c4TDB5bGTKd_oRvUiAQFb4D8" target="_blank">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                                Demo
+                            </a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2026 Crafted with <span style="color: #34D399;">&lt;3</span> by <strong>Pushkar</strong></p>
+            <div class="footer-links">
+                <a href="rss.xml" target="_blank">RSS FEED</a>
+                <span>•</span>
+                <a href="sitemap.xml" target="_blank">SITE MAP</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

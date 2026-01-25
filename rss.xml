@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="public/style.xsl"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PushkarScripts | Updates</title>
+    <link>https://pushkarscripts.github.io</link>
+    <description>Latest posts, projects and updates from Pushkar Singh.</description>
+    <language>en</language>
+    <lastBuildDate>Sun, 25 Jan 2026 00:00:00 GMT</lastBuildDate>
+    <atom:link href="https://pushkarscripts.github.io/rss.xml" rel="self" type="application/rss+xml"/>
+    
+    <item>
+      <title>PushkarScripts | Portfolio</title>
+      <link>https://pushkarscripts.github.io/</link>
+      <guid>https://pushkarscripts.github.io/</guid>
+      <description>Welcome to my portfolio</description>
+      <pubDate>Sun, 25 Jan 2026 00:00:00 GMT</pubDate>
+    </item>
+    
+    <item>
+      <title>Projects | PushkarScripts</title>
+      <link>https://pushkarscripts.github.io/#projects</link>
+      <guid>https://pushkarscripts.github.io/#projects</guid>
+      <description>Projects, demos and case studies</description>
+      <pubDate>Sun, 25 Jan 2026 00:00:00 GMT</pubDate>
+    </item>
+  </channel>
+</rss>
