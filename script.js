@@ -60,40 +60,30 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // --- Tech Stack ---
     const techData = [
-        { name: "React", category: "frontend", color: "#61DAFB" },
-        { name: "Next.js", category: "frontend", color: "#FFFFFF" },
-        { name: "TypeScript", category: "frontend", color: "#3178C6" },
-        { name: "TailwindCSS", category: "frontend", color: "#06B6D4" },
-        { name: "JavaScript", category: "frontend", color: "#F7DF1E" },
+        { name: "React", category: "frontend", color: "#61DAFB", icon: "devicon-react-original" },
+        { name: "Next.js", category: "frontend", color: "#FFFFFF", icon: "devicon-nextjs-plain" },
+        { name: "TypeScript", category: "frontend", color: "#3178C6", icon: "devicon-typescript-plain" },
+        { name: "TailwindCSS", category: "frontend", color: "#06B6D4", icon: "devicon-tailwindcss-original" },
+        { name: "JavaScript", category: "frontend", color: "#F7DF1E", icon: "devicon-javascript-plain" },
         
-        { name: "Node.js", category: "backend", color: "#83CD29" },
-        { name: "Express", category: "backend", color: "#FFFFFF" },
-        { name: "Flask", category: "backend", color: "#FFFFFF" },
+        { name: "Node.js", category: "backend", color: "#83CD29", icon: "devicon-nodejs-plain" },
+        { name: "Express", category: "backend", color: "#FFFFFF", icon: "devicon-express-original" },
+        { name: "Flask", category: "backend", color: "#FFFFFF", icon: "devicon-flask-original" },
         
-        { name: "Python", category: "aiml", color: "#FFD43B" },
-        { name: "Scikit Learn", category: "aiml", color: "#F7931E" },
-        { name: "Numpy", category: "aiml", color: "#013243" },
-        { name: "Pandas", category: "aiml", color: "#150458" },
-        { name: "Seaborn", category: "aiml", color: "#4C72B0" },
+        { name: "Python", category: "aiml", color: "#FFD43B", icon: "devicon-python-plain" },
+        { name: "Scikit Learn", category: "aiml", color: "#F7931E", icon: "devicon-scikitlearn-plain" },
+        { name: "Numpy", category: "aiml", color: "#00465d", icon: "devicon-numpy-plain" },
+        { name: "Pandas", category: "aiml", color: "#1c047f", icon: "devicon-pandas-plain" },
+        { name: "Seaborn", category: "aiml", color: "#4C72B0", icon: "devicon-python-plain" }, // Fallback to python
         
-        { name: "Docker", category: "devops", color: "#0DB7ED" },
-        { name: "Nginx", category: "devops", color: "#009639" },
-        { name: "Git", category: "devops", color: "#F05033" },
+        { name: "Docker", category: "devops", color: "#0DB7ED", icon: "devicon-docker-plain" },
+        { name: "Nginx", category: "devops", color: "#009639", icon: "devicon-nginx-original" },
+        { name: "Git", category: "devops", color: "#F05033", icon: "devicon-git-plain" },
         
-        { name: "Postgres", category: "databases", color: "#336791" },
-        { name: "MongoDB", category: "databases", color: "#47A248" },
-        { name: "Redis", category: "databases", color: "#DC382D" },
+        { name: "Postgres", category: "databases", color: "#336791", icon: "devicon-postgresql-plain" },
+        { name: "MongoDB", category: "databases", color: "#47A248", icon: "devicon-mongodb-plain" },
+        { name: "Redis", category: "databases", color: "#DC382D", icon: "devicon-redis-plain" },
     ];
-
-    // Simple icons map (using generic code icon for simplicity if specific SVG is missing)
-    // In a real app, I'd include the full SVG paths for each.
-    // Here I'll use a generic colored square or simple path for demo, 
-    // but better: generate a simple SVG based on the name's first letter or generic code icon.
-    
-    const getIcon = (name, color) => {
-        // Just returning a simple SVG with the initial letter for this vanilla demo
-        return `<svg viewBox="0 0 24 24" fill="none" stroke="${color}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="24" height="24"><rect x="3" y="3" width="18" height="18" rx="4"></rect><text x="12" y="16" text-anchor="middle" font-size="10" stroke="none" fill="${color}" font-family="monospace" font-weight="bold">${name[0]}</text></svg>`;
-    };
 
     const techGrid = document.getElementById('tech-grid');
     const tabs = document.querySelectorAll('.tech-tab');
@@ -103,14 +93,14 @@ document.addEventListener('DOMContentLoaded', () => {
         
         const filtered = category === 'all' 
             ? techData 
-            : techData.filter(item => item.category === category || (category === 'tools' && ['devops'].includes(item.category))); // mapping tools roughly
+            : techData.filter(item => item.category === category || (category === 'tools' && ['devops'].includes(item.category)));
         
         filtered.forEach(tech => {
             const card = document.createElement('div');
             card.className = 'tech-card';
             card.innerHTML = `
                 <div class="tech-icon-box" style="background: ${tech.color}20">
-                    ${getIcon(tech.name, tech.color)}
+                    <i class="${tech.icon}" style="font-size: 2rem; color: ${tech.color};"></i>
                 </div>
                 <div class="tech-name">${tech.name}</div>
             `;
