@@ -3,33 +3,49 @@
   <channel>
     <title>PushkarScripts | Updates</title>
     <link>https://pushkarscripts.github.io</link>
-    <description>Latest posts, projects and updates from Pushkar Singh.</description>
+    <description>Navigation feed for Pushkar Singh's portfolio.</description>
     <language>en</language>
     <lastBuildDate>Sun, 06 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://pushkarscripts.github.io/rss.xml" rel="self" type="application/rss+xml"/>
     
     <item>
-      <title>Portfolio revamp: achievements, certifications &amp; SEO hero</title>
+      <title>Homepage</title>
       <link>https://pushkarscripts.github.io/</link>
-      <guid>https://pushkarscripts.github.io/2026-12-06</guid>
-      <description>Portfolio revamp with a new Achievements section, a Certifications section with a certificate modal, new images and a favicon. Replaced the JS typewriter with an SEO-friendly static hero tagline and CSS fade/slide-up entrance, removed the unsupported XSLT stylesheet from the RSS feed, and rewrote the README with a variant guide.</description>
+      <guid>https://pushkarscripts.github.io/</guid>
+      <description>Default page — intro and hero.</description>
       <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     
     <item>
-      <title>PushkarScripts | Portfolio</title>
-      <link>https://pushkarscripts.github.io/</link>
-      <guid>https://pushkarscripts.github.io/</guid>
-      <description>Welcome to my portfolio</description>
-      <pubDate>Sun, 25 Jan 2026 00:00:00 GMT</pubDate>
+      <title>Experience</title>
+      <link>https://pushkarscripts.github.io/#experience</link>
+      <guid>https://pushkarscripts.github.io/#experience</guid>
+      <description>Work timeline and experience.</description>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     
     <item>
-      <title>Projects | PushkarScripts</title>
+      <title>Achievements</title>
+      <link>https://pushkarscripts.github.io/#achievements</link>
+      <guid>https://pushkarscripts.github.io/#achievements</guid>
+      <description>Achievements and milestones.</description>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    
+    <item>
+      <title>Projects</title>
       <link>https://pushkarscripts.github.io/#projects</link>
       <guid>https://pushkarscripts.github.io/#projects</guid>
-      <description>Projects, demos and case studies</description>
-      <pubDate>Sun, 25 Jan 2026 00:00:00 GMT</pubDate>
+      <description>Projects, demos and case studies.</description>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    
+    <item>
+      <title>Certifications</title>
+      <link>https://pushkarscripts.github.io/#certifications</link>
+      <guid>https://pushkarscripts.github.io/#certifications</guid>
+      <description>Certifications and credentials.</description>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
