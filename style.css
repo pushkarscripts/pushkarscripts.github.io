@@ -881,6 +881,10 @@ footer {
     }
 
     /* Hero adjustments */
+    .hero-section {
+        padding-top: 90px;
+    }
+
     .hero-text h1 {
         font-size: 2.5rem;
     }
