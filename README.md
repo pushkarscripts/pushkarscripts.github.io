@@ -5,7 +5,7 @@ A high-performance, single-page developer portfolio built with pure HTML, CSS, a
 ## 🚀 Features
 
 - **Modern UI**: Dark navy and teal theme with glassmorphism effects.
-- **Typewriter Effect**: Dynamic hero introduction using pure JavaScript.
+- **SEO-Friendly Hero**: Static hero tagline with a CSS-only fade/slide-up entrance (no JS-injected text).
 - **Responsive Design**: Completely revamped mobile experience with horizontal scrolling tech stack.
 - **Dynamic Tech Stack**: Filterable skill categories (Frontend, Backend, AI/ML, etc.).
 - **Work Timeline**: Clean, gradient-accented experience section.
@@ -16,7 +16,7 @@ A high-performance, single-page developer portfolio built with pure HTML, CSS, a
 
 - `index.html`: Main site structure and content.
 - `style.css`: Custom styling with CSS variables and responsive media queries.
-- `script.js`: Interactive logic (typewriter, tabs, scroll reveals, mobile menu).
+- `script.js`: Interactive logic (tabs, scroll reveals, mobile menu).
 - `public/`: Image assets and RSS styling (`style.xsl`).
 - `rss.xml` & `sitemap.xml`: SEO and syndication files.
 

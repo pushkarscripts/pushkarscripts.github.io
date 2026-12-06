@@ -1,24 +1,4 @@
 document.addEventListener('DOMContentLoaded', () => {
-    // --- Typewriter Effect ---
-    const typewriterElement = document.getElementById('typewriter-text');
-    const fullText = "I am a developer based in India. I enjoy programming, exploring technology, and building innovative solutions.";
-    const typingSpeed = 40;
-    
-    let charIndex = 0;
-    
-    function type() {
-        if (charIndex < fullText.length) {
-            typewriterElement.textContent += fullText.charAt(charIndex);
-            charIndex++;
-            setTimeout(type, typingSpeed);
-        } else {
-            document.querySelector('.cursor').style.display = 'none'; // Stop blinking cursor optionally
-        }
-    }
-    
-    // Start typing after a small delay
-    setTimeout(type, 1000);
-
     // --- Navbar Scroll Effect ---
     const navbar = document.getElementById('navbar');
     window.addEventListener('scroll', () => {
