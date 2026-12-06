@@ -143,4 +143,69 @@ document.addEventListener('DOMContentLoaded', () => {
         
         backgroundLayer.appendChild(iconDiv);
     }
+
+    // --- Certificate Modal (desktop only) ---
+    const certModal = document.getElementById('cert-modal');
+    const certModalImg = document.getElementById('cert-modal-img');
+    const certModalTitle = document.getElementById('cert-modal-title');
+    const certCards = document.querySelectorAll('.cert-card, .achievement-link[data-src]');
+    let lastActiveEl = null;
+
+    function openCertModal(card) {
+        if (window.innerWidth < 768) return; // modal only on desktop/laptop
+        lastActiveEl = document.activeElement;
+        certModalImg.src = card.dataset.src;
+        certModalImg.alt = card.dataset.title || 'certificate preview';
+        certModalTitle.textContent = card.dataset.title || '';
+        certModal.hidden = false;
+        document.body.style.overflow = 'hidden';
+        certModal.focus();
+    }
+
+    function closeCertModal() {
+        certModal.hidden = true;
+        certModalImg.src = '';
+        document.body.style.overflow = '';
+        if (lastActiveEl) lastActiveEl.focus();
+    }
+
+    certCards.forEach(card => {
+        card.addEventListener('click', () => openCertModal(card));
+    });
+
+    certModal.querySelectorAll('[data-close]').forEach(el => {
+        el.addEventListener('click', closeCertModal);
+    });
+
+    window.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && !certModal.hidden) {
+            closeCertModal();
+        }
+    });
+
+    // --- Navbar Scrollspy ---
+    const navLinks = document.querySelectorAll('.nav-link');
+    const spySections = ['home', 'experience', 'achievements', 'projects', 'certifications']
+        .map(id => document.getElementById(id))
+        .filter(Boolean);
+
+    const setActiveNav = (id) => {
+        navLinks.forEach(link => {
+            link.classList.toggle('active', link.dataset.section === id);
+        });
+    };
+
+    const scrollSpy = () => {
+        const offset = window.innerHeight * 0.35;
+        let current = spySections[0] ? spySections[0].id : null;
+        spySections.forEach(section => {
+            if (section.getBoundingClientRect().top <= offset) {
+                current = section.id;
+            }
+        });
+        if (current) setActiveNav(current);
+    };
+
+    window.addEventListener('scroll', scrollSpy);
+    scrollSpy();
 });
