@@ -1,37 +1,32 @@
 # Pushkar Singh | Portfolio
 
-A high-performance, single-page developer portfolio built with pure HTML, CSS, and Vanilla JavaScript. Optimized for GitHub Pages with zero dependencies.
+Single-page developer portfolio built with HTML, CSS, and Vanilla JS. No frameworks, no build step. Hosted on GitHub Pages.
 
-## 🚀 Features
+## Contents
 
-- **Modern UI**: Dark navy and teal theme with glassmorphism effects.
-- **SEO-Friendly Hero**: Static hero tagline with a CSS-only fade/slide-up entrance (no JS-injected text).
-- **Responsive Design**: Completely revamped mobile experience with horizontal scrolling tech stack.
-- **Dynamic Tech Stack**: Filterable skill categories (Frontend, Backend, AI/ML, etc.).
-- **Work Timeline**: Clean, gradient-accented experience section.
-- **Project Showcase**: Visual grid featuring links to source code and live demos.
-- **SEO & RSS**: Built-in `sitemap.xml` and styled `rss.xml` feed for better indexability and updates.
+- Dark navy + teal theme with glassmorphism.
+- Hero with a CSS fade/slide-up entrance (SEO-friendly, no JS-injected text).
+- Filterable tech stack, work timeline, and project grid.
+- SEO files: `sitemap.xml` and `rss.xml`.
 
-## 📁 Project Structure
+## Deploy
 
-- `index.html`: Main site structure and content.
-- `style.css`: Custom styling with CSS variables and responsive media queries.
-- `script.js`: Interactive logic (tabs, scroll reveals, mobile menu).
-- `public/`: Image assets and RSS styling (`style.xsl`).
-- `rss.xml` & `sitemap.xml`: SEO and syndication files.
+1. Fork or clone the repo.
+2. In your repo, open **Settings > Pages**.
+3. Select the `main` branch and root (`/`) as the source.
+4. Live at `https://pushkarscripts.github.io/`.
 
-## 🛠️ Deployment
+## Make your own variant
 
-1.  **Fork/Clone** the repository.
-2.  Go to **Settings > Pages** in your GitHub repo.
-3.  Select the `main` branch and the root (`/`) folder as the source.
-4.  Your site will be live at `https://yourusername.github.io/`.
+1. **Fork** the repo to your account.
+2. **Content**: edit `index.html` for text, and `script.js` for the tab and project data.
+3. **Theme**: change the color variables in `:root` at the top of `style.css`.
+4. **Assets**: replace images in `public/`.
+5. **SEO**: update the URLs in `sitemap.xml` and `rss.xml` to your own domain.
+6. Enable **Settings > Pages** on your fork (see above).
 
-## 🎨 Customization
-
-- **Theme**: Update the color variables in the `:root` section of `style.css`.
-- **Content**: Modify the profile, projects, and experience data directly in `index.html` and `script.js`.
-- **Assets**: Swap images in the `public/` directory.
+That's the whole thing — no tooling required.
 
 ---
-Crafted with <3 by [Pushkar Singh](https://github.com/pushkarscripts)
+
+Feel free to fork it and make your own variant.
