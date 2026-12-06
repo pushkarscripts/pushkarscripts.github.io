@@ -1,13 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-stylesheet type="text/xsl" href="public/style.xsl"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>PushkarScripts | Updates</title>
     <link>https://pushkarscripts.github.io</link>
     <description>Latest posts, projects and updates from Pushkar Singh.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 25 Jan 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://pushkarscripts.github.io/rss.xml" rel="self" type="application/rss+xml"/>
+    
+    <item>
+      <title>Portfolio revamp: achievements, certifications &amp; SEO hero</title>
+      <link>https://pushkarscripts.github.io/</link>
+      <guid>https://pushkarscripts.github.io/2026-12-06</guid>
+      <description>Portfolio revamp with a new Achievements section, a Certifications section with a certificate modal, new images and a favicon. Replaced the JS typewriter with an SEO-friendly static hero tagline and CSS fade/slide-up entrance, removed the unsupported XSLT stylesheet from the RSS feed, and rewrote the README with a variant guide.</description>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
     
     <item>
       <title>PushkarScripts | Portfolio</title>
